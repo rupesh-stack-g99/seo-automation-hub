@@ -17,7 +17,6 @@ st.markdown("""
     padding-bottom: 3rem;
 }
 
-/* Glassmorphism Card */
 .tool-card {
     background: rgba(128, 128, 128, 0.05);
     backdrop-filter: blur(10px);
@@ -65,7 +64,6 @@ st.write("")
 st.divider()
 
 # 4. Audit Tools
-
 col1, col2, col3 = st.columns(3, gap="large")
 
 # IMAGE ALT CHECKER
@@ -108,28 +106,8 @@ with col2:
         type="primary"
     )
 
-# PAGE SPEED
-with col3:
-    st.markdown("""
-        <div class="tool-card">
-            <div class="tool-title">⚡ Page Speed</div>
-            <div class="tool-desc">
-                Analyze website loading speed, performance metrics,
-                and Core Web Vitals. Identify opportunities to improve
-                page performance and user experience.
-            </div>
-        </div>
-    """, unsafe_allow_html=True)
-
-    st.link_button(
-        "Check Page Speed ↗️",
-        "https://page-speed-auditor-growth99.streamlit.app/",
-        use_container_width=True,
-        type="primary"
-    )
-
 # SEO VITAL AUDIT
-with col1:
+with col3:
     st.markdown("""
         <div class="tool-card">
             <div class="tool-title">🚀 SEO Vital Audit</div>
@@ -163,6 +141,6 @@ with footer_right:
     st.markdown(
         "<p style='text-align: right; color: gray; "
         "font-size: 0.8rem; opacity: 0.4;'>"
-        "v5.3 // Growth99 Audit Tools</p>",
+        "v5.4 // Growth99 Audit Tools</p>",
         unsafe_allow_html=True
     )
