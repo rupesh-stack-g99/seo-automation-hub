@@ -3,28 +3,18 @@ import streamlit as st
 
 # 1. Page Configuration
 st.set_page_config(
-    page_title="Growth99 SEO Automation Hub",
+    page_title="Growth99 Audit Tools",
     page_icon="⚡",
     layout="wide",
     initial_sidebar_state="collapsed"
 )
 
-# 2. Premium CSS (Optimized for Light & Dark)
+# 2. Premium CSS
 st.markdown("""
 <style>
 .block-container {
     padding-top: 2.5rem;
     padding-bottom: 3rem;
-}
-
-/* Modern Subtitle Gradient */
-.main-subtitle {
-    background: linear-gradient(90deg, #2563eb, #10b981);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    font-weight: 600;
-    font-size: 1.15rem;
-    margin-bottom: 2rem;
 }
 
 /* Glassmorphism Card */
@@ -68,28 +58,13 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-# 3. Header Banner
-st.markdown("# ⚡ Growth99 SEO Automation Hub")
+# 3. Dashboard Heading
+st.markdown("# ⚡ Growth99 Audit Tools")
 
-st.markdown(
-    '<p class="main-subtitle">'
-    'Unified Operations Center & Advanced Analytics Hub'
-    '</p>',
-    unsafe_allow_html=True
-)
-
-# 4. Tool Deployment Ribbon
-st.metric(
-    label="Tools Connected",
-    value="3 / 3 Active",
-    delta="100% Operational"
-)
-
+st.write("")
 st.divider()
 
-# 5. Core Applications Section
-st.markdown("### 🛠️ Core SEO Frameworks")
-st.write("")
+# 4. Audit Tools
 
 col1, col2, col3 = st.columns(3, gap="large")
 
@@ -133,27 +108,47 @@ with col2:
         type="primary"
     )
 
-# SEO VITAL AUDIT
+# PAGE SPEED
 with col3:
     st.markdown("""
         <div class="tool-card">
-            <div class="tool-title">⚡ SEO Vital Audit</div>
+            <div class="tool-title">⚡ Page Speed</div>
             <div class="tool-desc">
-                Audit website PageSpeed, Core Web Vitals, and
-                technical performance metrics. Identify opportunities
-                to improve loading speed and overall website health.
+                Analyze website loading speed, performance metrics,
+                and Core Web Vitals. Identify opportunities to improve
+                page performance and user experience.
             </div>
         </div>
     """, unsafe_allow_html=True)
 
     st.link_button(
-        "Execute SEO Audit ↗️",
+        "Check Page Speed ↗️",
         "https://page-speed-auditor-growth99.streamlit.app/",
         use_container_width=True,
         type="primary"
     )
 
-# 6. Footer
+# SEO VITAL AUDIT
+with col1:
+    st.markdown("""
+        <div class="tool-card">
+            <div class="tool-title">🚀 SEO Vital Audit</div>
+            <div class="tool-desc">
+                Perform a comprehensive SEO health audit to identify
+                technical issues, optimization opportunities, and
+                areas affecting overall website SEO performance.
+            </div>
+        </div>
+    """, unsafe_allow_html=True)
+
+    st.link_button(
+        "Run SEO Vital Audit ↗️",
+        "https://page-speed-auditor-growth99.streamlit.app/",
+        use_container_width=True,
+        type="primary"
+    )
+
+# 5. Footer
 st.write("")
 st.divider()
 
@@ -168,6 +163,6 @@ with footer_right:
     st.markdown(
         "<p style='text-align: right; color: gray; "
         "font-size: 0.8rem; opacity: 0.4;'>"
-        "v5.2 // Precision Minimal Architecture</p>",
+        "v5.3 // Growth99 Audit Tools</p>",
         unsafe_allow_html=True
     )
