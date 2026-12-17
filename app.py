@@ -25,7 +25,7 @@ st.markdown("""
     border-radius: 16px;
     padding: 30px;
     margin-bottom: 15px;
-    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.03);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.03);
     transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     min-height: 220px;
 }
@@ -57,14 +57,17 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
+
 # 3. Dashboard Heading
 st.markdown("# ⚡ Growth99 Audit Tools")
 
 st.write("")
 st.divider()
 
-# 4. Audit Tools
+
+# 4. Audit Tools - First Row
 col1, col2, col3 = st.columns(3, gap="large")
+
 
 # IMAGE ALT CHECKER
 with col1:
@@ -86,6 +89,7 @@ with col1:
         type="primary"
     )
 
+
 # SCHEMA CHECKER
 with col2:
     st.markdown("""
@@ -105,6 +109,7 @@ with col2:
         use_container_width=True,
         type="primary"
     )
+
 
 # SEO VITAL AUDIT
 with col3:
@@ -126,7 +131,57 @@ with col3:
         type="primary"
     )
 
-# 5. Footer
+
+# 5. Audit Tools - Second Row
+st.write("")
+col4, col5, col6 = st.columns(3, gap="large")
+
+
+# CATEGORY & TAG NOINDEX CHECKER
+with col4:
+    st.markdown("""
+        <div class="tool-card">
+            <div class="tool-title">🚫 Category & Tag Noindex Checker</div>
+            <div class="tool-desc">
+                Check category and tag archive pages for noindex
+                directives. Identify indexing issues and verify
+                whether these pages are configured correctly
+                for search engine crawling and indexing.
+            </div>
+        </div>
+    """, unsafe_allow_html=True)
+
+    st.link_button(
+        "Check Category & Tag Noindex ↗️",
+        "https://category-tag-noindex-checker-g99.streamlit.app/",
+        use_container_width=True,
+        type="primary"
+    )
+
+
+# SITEMAP AUDITOR
+with col5:
+    st.markdown("""
+        <div class="tool-card">
+            <div class="tool-title">🗺️ Sitemap Auditor</div>
+            <div class="tool-desc">
+                Audit XML and HTML sitemaps to identify broken URLs,
+                duplicate URLs, and sitemap-related issues.
+                Improve sitemap accuracy and ensure search engines
+                can discover valid website pages.
+            </div>
+        </div>
+    """, unsafe_allow_html=True)
+
+    st.link_button(
+        "Run Sitemap Audit ↗️",
+        "https://sitemap-auditor-g99.streamlit.app/",
+        use_container_width=True,
+        type="primary"
+    )
+
+
+# 6. Footer
 st.write("")
 st.divider()
 
@@ -141,6 +196,6 @@ with footer_right:
     st.markdown(
         "<p style='text-align: right; color: gray; "
         "font-size: 0.8rem; opacity: 0.4;'>"
-        "v5.4 // Growth99 Audit Tools</p>",
+        "v5.5 // Growth99 Audit Tools</p>",
         unsafe_allow_html=True
     )
