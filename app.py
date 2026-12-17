@@ -1,4 +1,3 @@
-
 import streamlit as st
 
 # 1. Page Configuration
@@ -176,6 +175,28 @@ with col5:
     st.link_button(
         "Run Sitemap Audit ↗️",
         "https://sitemap-auditor-g99.streamlit.app/",
+        use_container_width=True,
+        type="primary"
+    )
+
+
+# OPEN GRAPH CHECKER
+with col6:
+    st.markdown("""
+        <div class="tool-card">
+            <div class="tool-title">🌐 Open Graph Checker</div>
+            <div class="tool-desc">
+                Analyze Open Graph meta tags to identify missing
+                or incorrect social sharing metadata. Verify OG titles,
+                descriptions, images, and URLs to improve link previews
+                across social media platforms.
+            </div>
+        </div>
+    """, unsafe_allow_html=True)
+
+    st.link_button(
+        "Check Open Graph Tags ↗️",
+        "https://og-checker-g99.streamlit.app/",
         use_container_width=True,
         type="primary"
     )
