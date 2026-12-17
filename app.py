@@ -165,7 +165,7 @@ with col5:
         <div class="tool-card">
             <div class="tool-title">🗺️ Sitemap Auditor</div>
             <div class="tool-desc">
-                Audit XML and HTML sitemaps to identify broken URLs,
+                Audit sitemaps to identify broken URLs,
                 duplicate URLs, and sitemap-related issues.
                 Improve sitemap accuracy and ensure search engines
                 can discover valid website pages.
